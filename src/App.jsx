@@ -1349,6 +1349,10 @@ export default function App() {
             </button>
           ))}
         </nav>
+
+        <div className="mobile-menu-hint">
+          <span>→ Geser ke kanan untuk melihat menu lainnya</span>
+        </div>
       </aside>
 
       <main className="main">

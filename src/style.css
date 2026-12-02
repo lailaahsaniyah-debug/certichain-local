@@ -649,3 +649,20 @@ button {
     font-weight: 600;
   }
 }
+/* Petunjuk geser menu pada layar HP */
+.mobile-menu-hint {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .mobile-menu-hint {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px 0;
+    color: #cbd5e1;
+    font-size: 13px;
+    text-align: center;
+    opacity: 0.9;
+  }
+}
