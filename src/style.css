@@ -633,3 +633,19 @@ button {
 .cc-actions button {
   cursor: pointer;
 }
+.mobile-scroll-hint {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .mobile-scroll-hint {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 16px 14px;
+    color: #93c5fd;
+    font-size: 13px;
+    font-weight: 600;
+  }
+}
